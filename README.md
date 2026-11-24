@@ -418,7 +418,7 @@ Assets/
 ros2_ws/src/
 ├── gnc_control/  navigation, guidance and control nodes
 └── auv_hardware/ drivers and launch file of the real robot
-Docs/             documentation, images and videos
+Docs/             documentation, images, videos and the final presentation
 Tools/
 ├── cad_analysis/  physical properties of the robot from its CAD, CAD to Unity conversion
 └── scene_assets/  logo and sign textures of the campus scene
@@ -428,6 +428,7 @@ Tools/
 
 | Document | Content |
 | --- | --- |
+| [Final presentation (PDF)](Docs/presentation/RobotFish_Final_Presentation.pdf) | Slides of the final oral, 19 November 2026; the [PowerPoint version](Docs/presentation/RobotFish_Final_Presentation.pptx) includes the videos |
 | [GNC.md](Docs/GNC.md) | Commands, navigation, heading and depth control, missions and teleop: design, tests and how to run them |
 | [Robot_Setup.md](Docs/Robot_Setup.md) | Installation, calibration and first tests on the real robot |
 | [RobotFish_Model.md](Docs/RobotFish_Model.md) | Physical model of the robot and its tests |
